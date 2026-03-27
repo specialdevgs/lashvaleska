@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=GFS+Didot&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=GFS+Didot&family=Great+Vibes&display=swap');
+
+
+/* ============================
+   RESET GLOBAL
+============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ============================
+   BODY
+============================ */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #8a0fb0, #fbeaec);
+  color: #333;
+  text-align: center;
+}
+
+/* ============================
+   HERO
+============================ */
+.hero {
+  padding: 40px 20px;
+}
+
+/* LOGO */
+.logo {
+  width: 200px;
+  margin: auto;
+}
+
+/* Texto VF dentro do SVG */
+.logo-vf {
+  font-family: "GFS Didot", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 90px;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  color: #ffffff;
+}
+
+.logo-studio{
+  font-size: 70px;
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+  display: inline;
+  color: #ffffff;
+}
+
+/* ============================
+   TEXTOS
+============================ */
+h1 {
+  margin-top: 2px;
+  margin-bottom: 40px;
+  font-size: 2rem;
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: #ffffff;
+}
+
+
+
+.subtitle {
+  color: #333;
+  margin: 10px 0 20px;
+  opacity: 0.8;
+}
+
+/* ============================
+   BOTÃO
+============================ */
+.btn {
+  display: inline-block;
+  background: #ffffff;
+  color: #000000;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #4f0036;
+  transform: scale(1.05);
+  color: #ffffff;
+}
+
+.btn:active {
+  background: #4f0036;
+  color: #ffffff;
+  transform: scale(0.95);
+}
+
+/* ============================
+   QR CODE
+============================ */
+.qr {
+  border-color: #4f0036;
+  margin-top: 20px;
+}
+
+.qr img {
+  width: 150px;
+  border-radius: 5px;
+  padding: 0px;
+  box-shadow: 0 4px 10px rgba(217, 10, 172, 0.9);
+}
+
+/* ============================
+   SEÇÕES
+============================ */
+.section {
+  padding: 40px 20px;
+}
+
+.svc{
+  padding-bottom: 20px;
+}
+
+.cards {
+  display: grid;
+  gap: 15px;
+}
+
+.card {
+  font-family: "GFS Didot", serif;
+  font-weight: 700;
+  font-style: normal;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  display: inline;
+}
+
+/* ============================
+   RODAPÉ
+============================ */
+footer {
+  padding: 30px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+/* ============================
+   RESPONSIVIDADE
+============================ */
+@media (min-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+}
